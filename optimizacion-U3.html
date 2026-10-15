@@ -1439,7 +1439,10 @@ g = X.T @ (s - y_tr) / n + lam * th     # el gradiente completo
 <p><code>X @ th</code> es la multiplicación matriz-por-lista de <code>numpy</code>: hace de un solo
 golpe los 249 productos punto que en Python puro serían dos <code>for</code> anidados.</p>
 <p><strong>Las constantes del problema.</strong> Con partición 70/30 estratificada y semilla 7
-quedan <code>n = 249</code> casos de entrenamiento. Eligiendo <code>λ = 1/n</code>, la curvatura
+quedan <code>n = 249</code> casos de entrenamiento. Dos símbolos antes de la fórmula:
+<code>Xᵀ</code> es la <strong>transpuesta</strong> de la tabla <code>X</code> (<code>X.T</code>: las filas pasan a columnas),
+y <code>λ_max(XᵀX)</code> es su <strong>mayor valor propio</strong>, que en Python se calcula con
+<code>np.linalg.eigvalsh(X.T @ X).max()</code>. Eligiendo <code>λ = 1/n</code>, la curvatura
 queda encajonada entre <code>μ = λ</code> y <code>L = λ_max(XᵀX)/(4n) + λ</code>, donde el <code>1/4</code> es la
 pendiente máxima de la sigmoide, que es lo mismo que la curvatura máxima de la
 pérdida de un solo caso. La salida de

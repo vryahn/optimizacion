@@ -3554,8 +3554,9 @@ discutir. Tres moldes que funcionan:</p>
 <li><strong>La vigencia explicada.</strong> No «sigue siendo relevante», sino <em>por qué</em> sigue
 siéndolo: qué propiedad del problema lo mantiene en uso. En un problema
 NP-difícil de enunciado corto, esa propiedad suele ser justamente la
-combinación de las dos cosas: se explica en dos renglones y su respuesta exacta
-no se obtiene sin enumerar.</li>
+combinación de las dos cosas: se explica en dos renglones, pero hallar su
+frente exacto puede ser costoso. Un método exacto puede podar regiones de
+búsqueda, como branch-and-bound, sin enumerar todos los subconjuntos.</li>
 <li><strong>La limitación asumida.</strong> Qué se pierde al usar estos métodos. Como se explica
 en <code><a class="ref" href="#b2-1-cuando-la-respuesta-no-es-un-punto">«El tema» §1</a></code>, un algoritmo evolutivo devuelve las mejores soluciones que
 vio y no tiene forma de saber cuánto le faltó: los métodos de las unidades 2 a
@@ -3806,12 +3807,13 @@ cuyas soluciones se elige según el hardware disponible. La estructura es la de 
 mochila —elegir bajo un presupuesto, con dos cuentas que pelean— con los mismos
 operadores que hoy traen las bibliotecas generales (Blank y Deb, 2020).</p>
 <p>El problema sigue en servicio por la razón por la que se eligió: se explica en
-dos renglones y su respuesta exacta no se obtiene sin enumerar. Lo que me llevo
+dos renglones y hallar su frente exacto puede ser costoso, aunque no exige
+enumerar todos los subconjuntos. Lo que me llevo
 de reproducirlo no es que estos métodos sean potentes, sino qué se cambia por
 qué. Antes un método podía certificar que había llegado; aquí ninguna de las diez
 corridas supo que le faltaban puntos, y solo lo supe yo porque tenía enumerada la
-respuesta. Ese conocimiento no existe donde estos métodos se usan de verdad, y
-por eso la instancia chica no es un juguete: es la única forma de saber si el
+respuesta. En instancias grandes esa referencia exacta puede ser muy costosa, y
+por eso la instancia chica permite comprobar si el
 instrumento está calibrado antes de llevarlo a donde ya no se comprueba.</p>
 <hr />
 <h4>De dónde sale cada cifra de la muestra</h4>
